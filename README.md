@@ -25,6 +25,12 @@ Les rôles ci-dessous ne sont pas vérifiés : ils sont déduits des noms et des
 | `Spark.exe` | Rôle inconnu ; le nom et l'icône évoquent un effet visuel, sans preuve. |
 | `VeryFun.exe` | Rôle inconnu ; le nom évoque un programme de divertissement, sans confirmer sa fonction réelle. |
 
+## Description
+
+Un virus informatique est un programme malveillant pouvant se propager ou agir sur un appareil sans le consentement de son utilisateur. Selon le programme, il peut perturber le système, endommager ou modifier des fichiers, ou compromettre des données. Les noms et les icônes de cette liste ne suffisent pas à déterminer si chaque fichier est un virus ni ce qu'il fait.
+
+`MEMZ` désigne aussi un cheval de Troie connu pour provoquer des effets perturbateurs sur Windows et pouvant rendre le système inutilisable. Cela ne permet pas de confirmer que `MEMZ.exe` dans ce dépôt est cette version. Pour les autres fichiers, leur comportement n'est pas identifiable à partir de la capture seule.
+
 Le bouclier Windows sur certaines icônes indique généralement qu'une demande d'autorisation administrateur peut apparaître. Cela ne prouve ni que le fichier est sûr ni qu'il est malveillant.
 
 N'examinez ces fichiers que dans un environnement isolé et contrôlé, sans données personnelles ni accès réseau.
