@@ -10,20 +10,20 @@ Ce dépôt regroupe plusieurs exécutables, visibles dans la capture ci-dessous.
 
 ![Capture des fichiers du dépôt](assets/virus-repo.png)
 
-## Signification probable des fichiers
+## Rôle connu ou suggéré
 
-Ces indications sont déduites uniquement des noms et des icônes visibles. Elles ne confirment pas la fonction réelle des fichiers.
+Les rôles ci-dessous ne sont pas vérifiés : ils sont déduits des noms et des icônes. Sans analyser les fichiers, leur comportement réel — et même leur appartenance à un virus connu — ne peut pas être confirmé.
 
-| Fichier | Signification suggérée |
+| Fichier | Rôle connu ou suggéré |
 |---|---|
-| `000.exe` | Nom générique ; sa fonction est inconnue. |
-| `BossDaMajor.exe` | L'icône évoque un paquet ou un installateur, sans le prouver. |
-| `DesktopPuzzle.exe` | Le nom évoque un jeu de puzzle sur le bureau. |
-| `IconDance.exe` | Le nom évoque une animation ou un effet sur les icônes. |
-| `MEMZ.exe` | MEMZ est le nom associé à un malware connu ; traiter ce fichier comme très dangereux. Le nom seul ne confirme pas son contenu. |
-| `RedEye.exe` | L'icône évoque la vision ou la surveillance ; la fonction est inconnue. |
-| `Spark.exe` | Le nom et l'icône évoquent un effet graphique ou visuel, sans certitude. |
-| `VeryFun.exe` | Le nom évoque un programme de divertissement, mais sa fonction réelle est inconnue. |
+| `000.exe` | Rôle inconnu ; le nom est générique. |
+| `BossDaMajor.exe` | Rôle inconnu ; l'icône ressemble à un paquet ou à un installateur, ce qui ne permet pas d'établir sa fonction. |
+| `DesktopPuzzle.exe` | Rôle inconnu ; le nom évoque un puzzle sur le bureau, mais cela ne confirme pas son comportement. |
+| `IconDance.exe` | Rôle inconnu ; le nom évoque une animation d'icônes, sans preuve. |
+| `MEMZ.exe` | MEMZ est le nom d'un cheval de Troie connu pour perturber Windows. Le nom seul ne prouve pas que ce fichier soit cette variante ; le traiter comme très dangereux. |
+| `RedEye.exe` | Rôle inconnu ; l'icône d'œil ne permet pas de conclure à une fonction de surveillance. |
+| `Spark.exe` | Rôle inconnu ; le nom et l'icône évoquent un effet visuel, sans preuve. |
+| `VeryFun.exe` | Rôle inconnu ; le nom évoque un programme de divertissement, sans confirmer sa fonction réelle. |
 
 Le bouclier Windows sur certaines icônes indique généralement qu'une demande d'autorisation administrateur peut apparaître. Cela ne prouve ni que le fichier est sûr ni qu'il est malveillant.
 
